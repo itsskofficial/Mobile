@@ -1,0 +1,7 @@
+| Title                                                        | Date | Paper                                                                                                      |
+| ------------------------------------------------------------ | ---- | ---------------------------------------------------------------------------------------------------------- |
+| A Look at the Design of the Android Framework                | _2012_ | [PDF](https://www.usenix.org/system/files/conference/hotdep12/hotdep12-final12.pdf)                          |
+| Who Killed My Battery?: A Case Study of a Large-Scale Smartphone Data Set | _2012_ | [PDF](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/eurosys12-final108.pdf)          |
+| Taming the Meta-language: The Case of React Native           | _2017_ | [PDF](https://dl.acm.org/doi/pdf/10.1145/3133850.3133856)                                                    |
+| Flutter: A Portable UI Toolkit for High-Quality Experiences Across Devices | _2018_ | [PDF](https://storage.googleapis.com/gweb-research2020-media/pubtools/pdf/46586.pdf)                        |
+| Swift: A Type-Safe, Fast, and Expressive Language            | _2020_ | [PDF](https://dl.acm.org/doi/pdf/10.1145/3386324)                                                            |
